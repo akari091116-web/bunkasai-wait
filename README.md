@@ -24,6 +24,18 @@ h1{color:#3399ff;text-shadow:2px 2px white;}
   font-size:55px;
   color:#ff4da6;
 }
+
+button{
+  margin-top:20px;
+  padding:10px 20px;
+  font-size:16px;
+  border:none;
+  border-radius:20px;
+  background:#3399ff;
+  color:white;
+  cursor:pointer;
+}
+button:hover{background:#1a75ff;}
 </style>
 </head>
 
@@ -33,6 +45,7 @@ h1{color:#3399ff;text-shadow:2px 2px white;}
 
 <div class="card">
   <div class="time" id="wait">-- 分</div>
+  <button onclick="updateWait()">🔄 更新</button>
 </div>
 
 <script>
@@ -43,7 +56,6 @@ function updateWait(){
 }
 
 updateWait();
-setInterval(updateWait,2000);
 </script>
 
 </body>
